@@ -1,15 +1,21 @@
 {
   "source": "Chess.com Published-Data API",
   "club_slug": "nashediyon-ki-toli-nkt",
-  "updated_at": "2026-11-28T08:04:03.810194+00:00",
+  "updated_at": "2026-11-28T20:19:21.496855+00:00",
   "club": {
     "name": "Nashediyon Ki Toli - NKT",
-    "members_count": 941,
-    "average_daily_rating": 812,
+    "members_count": 938,
+    "average_daily_rating": 813,
     "created": 1761922937,
     "url": "https://api.chess.com/pub/club/nashediyon-ki-toli-nkt"
   },
   "latest_members": [
+    {
+      "username": "ed3r3337",
+      "joined": 1795882478,
+      "url": "https://www.chess.com/member/ed3r3337",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/407894133.369c3dd8.200x200o.1f91c6b80f88.png"
+    },
     {
       "username": "eetjynnah-4",
       "joined": 1795808989,
@@ -21,12 +27,6 @@
       "joined": 1795807371,
       "url": "https://www.chess.com/member/nina_chess2017",
       "avatar": "https://images.chesscomfiles.com/uploads/v1/user/613192018.e8624378.200x200o.9abbddf661d1.jpg"
-    },
-    {
-      "username": "berkay",
-      "joined": 1795805073,
-      "url": "https://www.chess.com/member/Berkay",
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/438886847.fef03cca.200x200o.5e025182903a.jpg"
     }
   ],
   "next_team_match": null
