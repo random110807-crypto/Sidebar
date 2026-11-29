@@ -1,32 +1,32 @@
 {
   "source": "Chess.com Published-Data API",
   "club_slug": "nashediyon-ki-toli-nkt",
-  "updated_at": "2026-11-29T07:42:20.019286+00:00",
+  "updated_at": "2026-11-29T20:41:34.199881+00:00",
   "club": {
     "name": "Nashediyon Ki Toli - NKT",
-    "members_count": 938,
+    "members_count": 943,
     "average_daily_rating": 813,
     "created": 1761922937,
     "url": "https://api.chess.com/pub/club/nashediyon-ki-toli-nkt"
   },
   "latest_members": [
     {
-      "username": "ed3r3337",
-      "joined": 1795882478,
-      "url": "https://www.chess.com/member/ed3r3337",
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/407894133.369c3dd8.200x200o.1f91c6b80f88.png"
+      "username": "lion_prince-redemption",
+      "joined": 1796010685,
+      "url": "https://www.chess.com/member/Lion_Prince-Redemption",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/591241496.40a2f25c.200x200o.7f1f16b3352e.png"
     },
     {
-      "username": "eetjynnah-4",
-      "joined": 1795808989,
-      "url": "https://www.chess.com/member/eetjynnah-4",
-      "avatar": ""
+      "username": "titanchessoh",
+      "joined": 1796008371,
+      "url": "https://www.chess.com/member/titanchessoh",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/602801696.ee147f44.200x200o.71264cbb20c5.jpg"
     },
     {
-      "username": "nina_chess2017",
-      "joined": 1795807371,
-      "url": "https://www.chess.com/member/nina_chess2017",
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/613192018.e8624378.200x200o.9abbddf661d1.jpg"
+      "username": "the_ak_gambit",
+      "joined": 1795996817,
+      "url": "https://www.chess.com/member/The_AK_Gambit",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/413528785.ef1f199f.200x200o.09247f13e032.jpg"
     }
   ],
   "next_team_match": null
