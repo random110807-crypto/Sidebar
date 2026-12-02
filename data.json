@@ -1,7 +1,7 @@
 {
   "source": "Chess.com Published-Data API",
   "club_slug": "nashediyon-ki-toli-nkt",
-  "updated_at": "2026-12-01T02:36:52.771673+00:00",
+  "updated_at": "2026-12-02T10:59:24.192261+00:00",
   "club": {
     "name": "Nashediyon Ki Toli - NKT",
     "members_count": 940,
@@ -10,6 +10,12 @@
     "url": "https://api.chess.com/pub/club/nashediyon-ki-toli-nkt"
   },
   "latest_members": [
+    {
+      "username": "aarudildaru",
+      "joined": 1796127680,
+      "url": "https://www.chess.com/member/Aarudildaru",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/638679300.0186a7ec.200x200o.443d1bf18078.jpg"
+    },
     {
       "username": "scorpion-kiss",
       "joined": 1796121326,
@@ -21,12 +27,6 @@
       "joined": 1796042754,
       "url": "https://www.chess.com/member/Sanjay-vishakan",
       "avatar": "https://images.chesscomfiles.com/uploads/v1/user/430519257.f83b8d6f.200x200o.ce0c969153b2.png"
-    },
-    {
-      "username": "lion_prince-redemption",
-      "joined": 1796010685,
-      "url": "https://www.chess.com/member/Lion_Prince-Redemption",
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/591241496.40a2f25c.200x200o.7f1f16b3352e.png"
     }
   ],
   "next_team_match": null
