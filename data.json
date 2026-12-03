@@ -1,10 +1,10 @@
 {
   "source": "Chess.com Published-Data API",
   "club_slug": "nashediyon-ki-toli-nkt",
-  "updated_at": "2026-12-02T10:59:24.192261+00:00",
+  "updated_at": "2026-12-03T15:08:32.114336+00:00",
   "club": {
     "name": "Nashediyon Ki Toli - NKT",
-    "members_count": 940,
+    "members_count": 939,
     "average_daily_rating": 814,
     "created": 1761922937,
     "url": "https://api.chess.com/pub/club/nashediyon-ki-toli-nkt"
@@ -14,7 +14,7 @@
       "username": "aarudildaru",
       "joined": 1796127680,
       "url": "https://www.chess.com/member/Aarudildaru",
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/638679300.0186a7ec.200x200o.443d1bf18078.jpg"
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/638679300.46713303.200x200o.bff9a395f1eb.jpg"
     },
     {
       "username": "scorpion-kiss",
@@ -29,5 +29,9 @@
       "avatar": "https://images.chesscomfiles.com/uploads/v1/user/430519257.f83b8d6f.200x200o.ce0c969153b2.png"
     }
   ],
-  "next_team_match": null
+  "next_team_match": {
+    "name": "NKT CASABLANCA CHESS 6",
+    "start_time": 1796651100,
+    "url": "https://api.chess.com/pub/match/5008266"
+  }
 }
