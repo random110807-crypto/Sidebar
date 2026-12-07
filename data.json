@@ -1,32 +1,32 @@
 {
   "source": "Chess.com Published-Data API",
   "club_slug": "nashediyon-ki-toli-nkt",
-  "updated_at": "2026-12-06T20:43:09.790716+00:00",
+  "updated_at": "2026-12-07T08:35:08.365829+00:00",
   "club": {
     "name": "Nashediyon Ki Toli - NKT",
-    "members_count": 933,
-    "average_daily_rating": 815,
+    "members_count": 938,
+    "average_daily_rating": 814,
     "created": 1761922937,
     "url": "https://api.chess.com/pub/club/nashediyon-ki-toli-nkt"
   },
   "latest_members": [
     {
-      "username": "notaniketkumar",
-      "joined": 1796437350,
-      "url": "https://www.chess.com/member/NotAniketKumar",
-      "avatar": ""
+      "username": "cookiemonster2457",
+      "joined": 1796661274,
+      "url": "https://www.chess.com/member/COOKIEMONSTER2457",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/574305684.3244b308.200x200o.2619bea594db.jpg"
     },
     {
-      "username": "aarudildaru",
-      "joined": 1796127680,
-      "url": "https://www.chess.com/member/Aarudildaru",
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/638679300.04dbcc58.200x200o.2046a37fd465.jpg"
+      "username": "silhouette_fx",
+      "joined": 1796661254,
+      "url": "https://www.chess.com/member/Silhouette_fx",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/335384083.a27d5bc6.200x200o.568c2f271fc9.jpg"
     },
     {
-      "username": "sanjay-vishakan",
-      "joined": 1796042754,
-      "url": "https://www.chess.com/member/Sanjay-vishakan",
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/430519257.f83b8d6f.200x200o.ce0c969153b2.png"
+      "username": "fiydol",
+      "joined": 1796651759,
+      "url": "https://www.chess.com/member/fiydol",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/592694018.90450e14.200x200o.3801d70bb677.png"
     }
   ],
   "next_team_match": {
