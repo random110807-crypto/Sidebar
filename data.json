@@ -1,32 +1,32 @@
 {
   "source": "Chess.com Published-Data API",
   "club_slug": "nashediyon-ki-toli-nkt",
-  "updated_at": "2026-12-08T02:18:09.777106+00:00",
+  "updated_at": "2026-12-08T23:38:15.250444+00:00",
   "club": {
     "name": "Nashediyon Ki Toli - NKT",
-    "members_count": 955,
-    "average_daily_rating": 812,
+    "members_count": 959,
+    "average_daily_rating": 811,
     "created": 1761922937,
     "url": "https://api.chess.com/pub/club/nashediyon-ki-toli-nkt"
   },
   "latest_members": [
     {
-      "username": "alexanderthecrate45",
-      "joined": 1796709441,
-      "url": "https://www.chess.com/member/AlexanderTheCrate45",
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/539365417.6f661dd3.200x200o.db89bae94151.jpg"
+      "username": "lpokijuhbygvtfcdxrsz",
+      "joined": 1796784188,
+      "url": "https://www.chess.com/member/lpokijuhbygvtfcdxrsz",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/509284155.dd64e8b7.200x200o.a7e043097d6e.jpg"
     },
     {
-      "username": "owie_amazing",
-      "joined": 1796704362,
-      "url": "https://www.chess.com/member/owie_amazing",
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/428454843.b73ac4ae.200x200o.5df547961ce0.jpg"
+      "username": "shashltharoor",
+      "joined": 1796782106,
+      "url": "https://www.chess.com/member/ShashlTharoor",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/563353329.7930e3f2.200x200o.736e72b6dc22.jpg"
     },
     {
-      "username": "divslayzz",
-      "joined": 1796700981,
-      "url": "https://www.chess.com/member/divslayzz",
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/479240934.7ccd60e0.200x200o.0615039b1b7c.jpg"
+      "username": "proboiiiiiiiii",
+      "joined": 1796780486,
+      "url": "https://www.chess.com/member/proboiiiiiiiii",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/561263539.3b09e50f.200x200o.313d6ca5f777.jpg"
     }
   ],
   "next_team_match": {
