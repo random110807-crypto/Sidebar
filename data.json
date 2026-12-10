@@ -1,37 +1,37 @@
 {
   "source": "Chess.com Published-Data API",
   "club_slug": "nashediyon-ki-toli-nkt",
-  "updated_at": "2026-12-09T11:42:00.530516+00:00",
+  "updated_at": "2026-12-10T03:21:06.686410+00:00",
   "club": {
     "name": "Nashediyon Ki Toli - NKT",
-    "members_count": 964,
+    "members_count": 969,
     "average_daily_rating": 809,
     "created": 1761922937,
     "url": "https://api.chess.com/pub/club/nashediyon-ki-toli-nkt"
   },
   "latest_members": [
     {
-      "username": "puzzled-player",
-      "joined": 1796836260,
-      "url": "https://www.chess.com/member/Puzzled-Player",
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/468083522.d098b52a.200x200o.67a2ddc89a28.png"
+      "username": "blixzy4",
+      "joined": 1796873707,
+      "url": "https://www.chess.com/member/Blixzy4",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/333181609.6b286142.200x200o.d8f94d6dd485.jpg"
     },
     {
-      "username": "snyder_1223",
-      "joined": 1796835974,
-      "url": "https://www.chess.com/member/SNYDER_1223",
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/597460806.b8f826da.200x200o.56e917cf2881.jpg"
+      "username": "i-hate_chess_x",
+      "joined": 1796873371,
+      "url": "https://www.chess.com/member/I-Hate_Chess_x",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/623546324.9bdff9de.200x200o.9c9e7bd23df4.jpg"
     },
     {
-      "username": "adiskibidy",
-      "joined": 1796833453,
-      "url": "https://www.chess.com/member/AdiSkibidy",
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/402654599.6e2626ec.200x200o.53df57e7e992.png"
+      "username": "johnnyleefowler2008",
+      "joined": 1796872691,
+      "url": "https://www.chess.com/member/johnnyleefowler2008",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/611170840.a00d6f85.200x200o.a9e59ab42f4f.jpg"
     }
   ],
   "next_team_match": {
-    "name": "NKT Casablanca Chess ",
-    "start_time": 1796825700,
-    "url": "https://api.chess.com/pub/match/5008254"
+    "name": "NKT CASABLANCA CHESS 5",
+    "start_time": 1797003000,
+    "url": "https://api.chess.com/pub/match/5008256"
   }
 }
