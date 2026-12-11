@@ -1,32 +1,32 @@
 {
   "source": "Chess.com Published-Data API",
   "club_slug": "nashediyon-ki-toli-nkt",
-  "updated_at": "2026-12-10T03:21:06.686410+00:00",
+  "updated_at": "2026-12-11T05:58:50.050251+00:00",
   "club": {
     "name": "Nashediyon Ki Toli - NKT",
-    "members_count": 969,
+    "members_count": 971,
     "average_daily_rating": 809,
     "created": 1761922937,
     "url": "https://api.chess.com/pub/club/nashediyon-ki-toli-nkt"
   },
   "latest_members": [
     {
-      "username": "blixzy4",
-      "joined": 1796873707,
-      "url": "https://www.chess.com/member/Blixzy4",
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/333181609.6b286142.200x200o.d8f94d6dd485.jpg"
+      "username": "satyalt3",
+      "joined": 1796949701,
+      "url": "https://www.chess.com/member/SatyaLT3",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/311517071.e3b1ee0c.200x200o.061ca53c0586.jpg"
     },
     {
-      "username": "i-hate_chess_x",
-      "joined": 1796873371,
-      "url": "https://www.chess.com/member/I-Hate_Chess_x",
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/623546324.9bdff9de.200x200o.9c9e7bd23df4.jpg"
+      "username": "mystic_verdant_emerald353",
+      "joined": 1796946654,
+      "url": "https://www.chess.com/member/Mystic_Verdant_Emerald353",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/630238754.cebea5f7.200x200o.5f2737a1336a.png"
     },
     {
-      "username": "johnnyleefowler2008",
-      "joined": 1796872691,
-      "url": "https://www.chess.com/member/johnnyleefowler2008",
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/611170840.a00d6f85.200x200o.a9e59ab42f4f.jpg"
+      "username": "jahnavi_yara",
+      "joined": 1796945716,
+      "url": "https://www.chess.com/member/Jahnavi_Yara",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/546724367.b840224b.200x200o.2f7ce8fdd8f4.jpg"
     }
   ],
   "next_team_match": {
