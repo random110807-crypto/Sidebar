@@ -1,37 +1,37 @@
 {
   "source": "Chess.com Published-Data API",
   "club_slug": "nashediyon-ki-toli-nkt",
-  "updated_at": "2026-12-11T05:58:50.050251+00:00",
+  "updated_at": "2026-12-12T05:58:03.337412+00:00",
   "club": {
     "name": "Nashediyon Ki Toli - NKT",
     "members_count": 971,
-    "average_daily_rating": 809,
+    "average_daily_rating": 810,
     "created": 1761922937,
     "url": "https://api.chess.com/pub/club/nashediyon-ki-toli-nkt"
   },
   "latest_members": [
     {
+      "username": "peacbros721",
+      "joined": 1797032221,
+      "url": "https://www.chess.com/member/peacbros721",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/364291371.15040c53.200x200o.40930c6120c9.png"
+    },
+    {
+      "username": "mangwiu",
+      "joined": 1797026707,
+      "url": "https://www.chess.com/member/Mangwiu",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/440298639.08a39224.200x200o.67ff1c385bae.jpg"
+    },
+    {
       "username": "satyalt3",
       "joined": 1796949701,
       "url": "https://www.chess.com/member/SatyaLT3",
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/311517071.e3b1ee0c.200x200o.061ca53c0586.jpg"
-    },
-    {
-      "username": "mystic_verdant_emerald353",
-      "joined": 1796946654,
-      "url": "https://www.chess.com/member/Mystic_Verdant_Emerald353",
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/630238754.cebea5f7.200x200o.5f2737a1336a.png"
-    },
-    {
-      "username": "jahnavi_yara",
-      "joined": 1796945716,
-      "url": "https://www.chess.com/member/Jahnavi_Yara",
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/546724367.b840224b.200x200o.2f7ce8fdd8f4.jpg"
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/311517071.e708b9d1.200x200o.4245cc19b3ae.jpg"
     }
   ],
   "next_team_match": {
-    "name": "NKT CASABLANCA CHESS 5",
-    "start_time": 1797003000,
-    "url": "https://api.chess.com/pub/match/5008256"
+    "name": "NKT CASABLANCA CHESS 8",
+    "start_time": 1797072300,
+    "url": "https://api.chess.com/pub/match/5009816"
   }
 }
