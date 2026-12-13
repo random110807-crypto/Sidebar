@@ -1,37 +1,37 @@
 {
   "source": "Chess.com Published-Data API",
   "club_slug": "nashediyon-ki-toli-nkt",
-  "updated_at": "2026-12-12T05:58:03.337412+00:00",
+  "updated_at": "2026-12-13T04:41:09.077407+00:00",
   "club": {
     "name": "Nashediyon Ki Toli - NKT",
-    "members_count": 971,
+    "members_count": 972,
     "average_daily_rating": 810,
     "created": 1761922937,
     "url": "https://api.chess.com/pub/club/nashediyon-ki-toli-nkt"
   },
   "latest_members": [
     {
+      "username": "itsyunjii",
+      "joined": 1797131177,
+      "url": "https://www.chess.com/member/itsyunjii",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/569202186.3e841940.200x200o.8e5eeed4b035.png"
+    },
+    {
+      "username": "ww_001_sf",
+      "joined": 1797087435,
+      "url": "https://www.chess.com/member/WW_001_SF",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/651018294.8bc5cceb.200x200o.93baa0964134.jpg"
+    },
+    {
       "username": "peacbros721",
       "joined": 1797032221,
       "url": "https://www.chess.com/member/peacbros721",
       "avatar": "https://images.chesscomfiles.com/uploads/v1/user/364291371.15040c53.200x200o.40930c6120c9.png"
-    },
-    {
-      "username": "mangwiu",
-      "joined": 1797026707,
-      "url": "https://www.chess.com/member/Mangwiu",
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/440298639.08a39224.200x200o.67ff1c385bae.jpg"
-    },
-    {
-      "username": "satyalt3",
-      "joined": 1796949701,
-      "url": "https://www.chess.com/member/SatyaLT3",
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/311517071.e708b9d1.200x200o.4245cc19b3ae.jpg"
     }
   ],
   "next_team_match": {
-    "name": "NKT CASABLANCA CHESS 8",
-    "start_time": 1797072300,
-    "url": "https://api.chess.com/pub/match/5009816"
+    "name": "NKT CASABLANCA SPECIAL ",
+    "start_time": 1797161520,
+    "url": "https://api.chess.com/pub/match/5009818"
   }
 }
