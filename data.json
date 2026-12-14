@@ -1,15 +1,21 @@
 {
   "source": "Chess.com Published-Data API",
   "club_slug": "nashediyon-ki-toli-nkt",
-  "updated_at": "2026-12-13T04:41:09.077407+00:00",
+  "updated_at": "2026-12-14T03:52:02.057256+00:00",
   "club": {
     "name": "Nashediyon Ki Toli - NKT",
-    "members_count": 972,
+    "members_count": 973,
     "average_daily_rating": 810,
     "created": 1761922937,
     "url": "https://api.chess.com/pub/club/nashediyon-ki-toli-nkt"
   },
   "latest_members": [
+    {
+      "username": "jassiicutiee",
+      "joined": 1797210995,
+      "url": "https://www.chess.com/member/JassiiCutiee",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/652870748.ac78854c.200x200o.4366901cda39.png"
+    },
     {
       "username": "itsyunjii",
       "joined": 1797131177,
@@ -20,18 +26,12 @@
       "username": "ww_001_sf",
       "joined": 1797087435,
       "url": "https://www.chess.com/member/WW_001_SF",
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/651018294.8bc5cceb.200x200o.93baa0964134.jpg"
-    },
-    {
-      "username": "peacbros721",
-      "joined": 1797032221,
-      "url": "https://www.chess.com/member/peacbros721",
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/364291371.15040c53.200x200o.40930c6120c9.png"
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/651018294.9bed6532.200x200o.d02e8fb29889.jpg"
     }
   ],
   "next_team_match": {
-    "name": "NKT CASABLANCA SPECIAL ",
-    "start_time": 1797161520,
-    "url": "https://api.chess.com/pub/match/5009818"
+    "name": "R O G U E S vs Nashediyon Ki Toli - NKT",
+    "start_time": 1797602400,
+    "url": "https://api.chess.com/pub/match/5012044"
   }
 }
