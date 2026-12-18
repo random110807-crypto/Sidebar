@@ -1,10 +1,10 @@
 {
   "source": "Chess.com Published-Data API",
   "club_slug": "nashediyon-ki-toli-nkt",
-  "updated_at": "2026-12-18T05:37:45.140800+00:00",
+  "updated_at": "2026-12-18T17:47:12.481174+00:00",
   "club": {
     "name": "Nashediyon Ki Toli - NKT",
-    "members_count": 969,
+    "members_count": 972,
     "average_daily_rating": 810,
     "created": 1761922937,
     "url": "https://api.chess.com/pub/club/nashediyon-ki-toli-nkt"
@@ -13,8 +13,8 @@
     {
       "username": "epicleaves",
       "joined": 1797419919,
-      "url": "https://www.chess.com/member/EpicLeaves",
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/650333052.fa06fcdc.200x200o.646d84ecd062.jpg"
+      "url": "https://www.chess.com/member/epicleaves",
+      "avatar": ""
     },
     {
       "username": "yted_99",
@@ -26,12 +26,12 @@
       "username": "laarush",
       "joined": 1797182486,
       "url": "https://www.chess.com/member/laarush",
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/452832332.534dd664.200x200o.3188f17f7414.jpg"
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/452832332.8b78d322.200x200o.a521a602cb9e.jpg"
     }
   ],
   "next_team_match": {
-    "name": "R O G U E S vs Nashediyon Ki Toli - NKT",
-    "start_time": 1797602400,
-    "url": "https://api.chess.com/pub/match/5012044"
+    "name": "NKT CASABLANCA CHESS SPECIAL ",
+    "start_time": 1797931500,
+    "url": "https://api.chess.com/pub/match/5013920"
   }
 }
