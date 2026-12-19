@@ -1,7 +1,7 @@
 {
   "source": "Chess.com Published-Data API",
   "club_slug": "nashediyon-ki-toli-nkt",
-  "updated_at": "2026-12-18T17:47:12.481174+00:00",
+  "updated_at": "2026-12-19T05:27:55.271552+00:00",
   "club": {
     "name": "Nashediyon Ki Toli - NKT",
     "members_count": 972,
@@ -13,8 +13,8 @@
     {
       "username": "epicleaves",
       "joined": 1797419919,
-      "url": "https://www.chess.com/member/epicleaves",
-      "avatar": ""
+      "url": "https://www.chess.com/member/EpicLeaves",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/650333052.fa06fcdc.200x200o.646d84ecd062.jpg"
     },
     {
       "username": "yted_99",
@@ -23,10 +23,10 @@
       "avatar": ""
     },
     {
-      "username": "laarush",
-      "joined": 1797182486,
-      "url": "https://www.chess.com/member/laarush",
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/452832332.8b78d322.200x200o.a521a602cb9e.jpg"
+      "username": "itsyunjii",
+      "joined": 1797131177,
+      "url": "https://www.chess.com/member/itsyunjii",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/569202186.3e841940.200x200o.8e5eeed4b035.png"
     }
   ],
   "next_team_match": {
