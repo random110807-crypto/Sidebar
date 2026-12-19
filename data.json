@@ -1,32 +1,32 @@
 {
   "source": "Chess.com Published-Data API",
   "club_slug": "nashediyon-ki-toli-nkt",
-  "updated_at": "2026-12-19T05:27:55.271552+00:00",
+  "updated_at": "2026-12-19T17:11:49.649288+00:00",
   "club": {
     "name": "Nashediyon Ki Toli - NKT",
     "members_count": 972,
-    "average_daily_rating": 810,
+    "average_daily_rating": 811,
     "created": 1761922937,
     "url": "https://api.chess.com/pub/club/nashediyon-ki-toli-nkt"
   },
   "latest_members": [
     {
-      "username": "epicleaves",
-      "joined": 1797419919,
-      "url": "https://www.chess.com/member/EpicLeaves",
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/650333052.fa06fcdc.200x200o.646d84ecd062.jpg"
+      "username": "37od",
+      "joined": 1797719205,
+      "url": "https://www.chess.com/member/37oD",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/628210198.00007c29.200x200o.02a46636d70f.jpg"
     },
     {
-      "username": "yted_99",
-      "joined": 1797363437,
-      "url": "https://www.chess.com/member/yted_99",
-      "avatar": ""
+      "username": "rishivijayan23",
+      "joined": 1797711655,
+      "url": "https://www.chess.com/member/RishiVijayan23",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/640174192.491545cd.200x200o.8351eff8b40c.jpg"
     },
     {
-      "username": "itsyunjii",
-      "joined": 1797131177,
-      "url": "https://www.chess.com/member/itsyunjii",
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/569202186.3e841940.200x200o.8e5eeed4b035.png"
+      "username": "chinmoy1435",
+      "joined": 1797711600,
+      "url": "https://www.chess.com/member/ChiNmoy1435",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/632543208.5b351faf.200x200o.7cdccf0d34b6.png"
     }
   ],
   "next_team_match": {
