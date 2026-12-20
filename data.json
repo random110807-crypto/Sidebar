@@ -1,32 +1,32 @@
 {
   "source": "Chess.com Published-Data API",
   "club_slug": "nashediyon-ki-toli-nkt",
-  "updated_at": "2026-12-20T05:18:24.154218+00:00",
+  "updated_at": "2026-12-20T17:24:49.812630+00:00",
   "club": {
     "name": "Nashediyon Ki Toli - NKT",
-    "members_count": 977,
+    "members_count": 981,
     "average_daily_rating": 812,
     "created": 1761922937,
     "url": "https://api.chess.com/pub/club/nashediyon-ki-toli-nkt"
   },
   "latest_members": [
     {
-      "username": "qannu",
-      "joined": 1797766757,
-      "url": "https://www.chess.com/member/Qannu",
-      "avatar": ""
+      "username": "very_chatur",
+      "joined": 1797815366,
+      "url": "https://www.chess.com/member/Very_Chatur",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/85799266.fbd7a0c2.200x200o.da39fb34ccf1.jpg"
     },
     {
-      "username": "maradey",
-      "joined": 1797741776,
-      "url": "https://www.chess.com/member/Maradey",
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/91680400.c3d99aa6.200x200o.2335727f5537.jpg"
+      "username": "prithvi_plays-rapid",
+      "joined": 1797807320,
+      "url": "https://www.chess.com/member/Prithvi_Plays-rapid",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/627189640.ce633990.200x200o.b5c161af5685.jpg"
     },
     {
-      "username": "lys_gracieux",
-      "joined": 1797738905,
-      "url": "https://www.chess.com/member/Lys_Gracieux",
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/12155678.b39a13b3.200x200o.008fe2f83556.jpg"
+      "username": "try_hardertwice",
+      "joined": 1797794900,
+      "url": "https://www.chess.com/member/Try_hardertwice",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/496877641.dbc17472.200x200o.975fa1e11a86.jpg"
     }
   ],
   "next_team_match": {
