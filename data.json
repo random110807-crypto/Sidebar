@@ -1,32 +1,32 @@
 {
   "source": "Chess.com Published-Data API",
   "club_slug": "nashediyon-ki-toli-nkt",
-  "updated_at": "2026-12-21T05:54:47.385131+00:00",
+  "updated_at": "2026-12-21T21:10:23.682940+00:00",
   "club": {
     "name": "Nashediyon Ki Toli - NKT",
-    "members_count": 980,
-    "average_daily_rating": 812,
+    "members_count": 981,
+    "average_daily_rating": 811,
     "created": 1761922937,
     "url": "https://api.chess.com/pub/club/nashediyon-ki-toli-nkt"
   },
   "latest_members": [
     {
+      "username": "josef_matula",
+      "joined": 1797908331,
+      "url": "https://www.chess.com/member/josef_matula",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/68383996.1ca984e5.200x200o.7303620158b9.jpg"
+    },
+    {
+      "username": "chatpatacore",
+      "joined": 1797863342,
+      "url": "https://www.chess.com/member/Chatpatacore",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/591895396.1ae3070c.200x200o.ef37b9917309.jpg"
+    },
+    {
       "username": "plsunblockmenow",
       "joined": 1797822678,
-      "url": "https://www.chess.com/member/Plsunblockmenow",
+      "url": "https://www.chess.com/member/plsunblockmenow",
       "avatar": ""
-    },
-    {
-      "username": "very_chatur",
-      "joined": 1797815366,
-      "url": "https://www.chess.com/member/Very_Chatur",
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/85799266.fbd7a0c2.200x200o.da39fb34ccf1.jpg"
-    },
-    {
-      "username": "prithvi_plays-rapid",
-      "joined": 1797807320,
-      "url": "https://www.chess.com/member/Prithvi_Plays-rapid",
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/627189640.ce633990.200x200o.b5c161af5685.jpg"
     }
   ],
   "next_team_match": {
