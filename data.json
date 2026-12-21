@@ -1,15 +1,21 @@
 {
   "source": "Chess.com Published-Data API",
   "club_slug": "nashediyon-ki-toli-nkt",
-  "updated_at": "2026-12-20T17:24:49.812630+00:00",
+  "updated_at": "2026-12-21T05:54:47.385131+00:00",
   "club": {
     "name": "Nashediyon Ki Toli - NKT",
-    "members_count": 981,
+    "members_count": 980,
     "average_daily_rating": 812,
     "created": 1761922937,
     "url": "https://api.chess.com/pub/club/nashediyon-ki-toli-nkt"
   },
   "latest_members": [
+    {
+      "username": "plsunblockmenow",
+      "joined": 1797822678,
+      "url": "https://www.chess.com/member/Plsunblockmenow",
+      "avatar": ""
+    },
     {
       "username": "very_chatur",
       "joined": 1797815366,
@@ -21,12 +27,6 @@
       "joined": 1797807320,
       "url": "https://www.chess.com/member/Prithvi_Plays-rapid",
       "avatar": "https://images.chesscomfiles.com/uploads/v1/user/627189640.ce633990.200x200o.b5c161af5685.jpg"
-    },
-    {
-      "username": "try_hardertwice",
-      "joined": 1797794900,
-      "url": "https://www.chess.com/member/Try_hardertwice",
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/496877641.dbc17472.200x200o.975fa1e11a86.jpg"
     }
   ],
   "next_team_match": {
