@@ -1,11 +1,11 @@
 {
   "source": "Chess.com Published-Data API",
   "club_slug": "nashediyon-ki-toli-nkt",
-  "updated_at": "2026-12-22T06:51:42.871177+00:00",
+  "updated_at": "2026-12-22T19:28:00.773290+00:00",
   "club": {
     "name": "Nashediyon Ki Toli - NKT",
-    "members_count": 984,
-    "average_daily_rating": 811,
+    "members_count": 982,
+    "average_daily_rating": 812,
     "created": 1761922937,
     "url": "https://api.chess.com/pub/club/nashediyon-ki-toli-nkt"
   },
@@ -30,8 +30,8 @@
     }
   ],
   "next_team_match": {
-    "name": "NKT CASABLANCA CHESS SPECIAL ",
-    "start_time": 1797931500,
-    "url": "https://api.chess.com/pub/match/5013920"
+    "name": "NKT CASABLANCA CHESS MATCH",
+    "start_time": 1798031460,
+    "url": "https://api.chess.com/pub/match/5013924"
   }
 }
