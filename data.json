@@ -1,37 +1,37 @@
 {
   "source": "Chess.com Published-Data API",
   "club_slug": "nashediyon-ki-toli-nkt",
-  "updated_at": "2026-12-23T06:16:01.009671+00:00",
+  "updated_at": "2026-12-23T19:08:37.173878+00:00",
   "club": {
     "name": "Nashediyon Ki Toli - NKT",
-    "members_count": 986,
-    "average_daily_rating": 811,
+    "members_count": 988,
+    "average_daily_rating": 810,
     "created": 1761922937,
     "url": "https://api.chess.com/pub/club/nashediyon-ki-toli-nkt"
   },
   "latest_members": [
     {
-      "username": "devsharmaa07",
-      "joined": 1798029268,
-      "url": "https://www.chess.com/member/DevSharmaa07",
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/593666356.84897b8f.200x200o.67dfa92e28f7.jpg"
-    },
-    {
-      "username": "n0ah126f",
-      "joined": 1798007231,
-      "url": "https://www.chess.com/member/N0Ah126f",
+      "username": "consciously-dreamy",
+      "joined": 1798064118,
+      "url": "https://www.chess.com/member/consciously-dreamy",
       "avatar": ""
     },
     {
-      "username": "alienpro654",
-      "joined": 1798005369,
-      "url": "https://www.chess.com/member/alienpro654",
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/550016553.32000d7e.200x200o.f8990d7055f0.png"
+      "username": "isaac6254b",
+      "joined": 1798055000,
+      "url": "https://www.chess.com/member/isaac6254b",
+      "avatar": ""
+    },
+    {
+      "username": "hackthing007",
+      "joined": 1798054919,
+      "url": "https://www.chess.com/member/hackthing007",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/154140887.ca31ef77.200x200o.4440925a7523.png"
     }
   ],
   "next_team_match": {
-    "name": "NKT CASABLANCA CHESS MATCH",
-    "start_time": 1798031460,
-    "url": "https://api.chess.com/pub/match/5013924"
+    "name": "NKT WINTER CASABLANCA ",
+    "start_time": 1798199100,
+    "url": "https://api.chess.com/pub/match/5015628"
   }
 }
