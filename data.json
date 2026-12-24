@@ -1,32 +1,32 @@
 {
   "source": "Chess.com Published-Data API",
   "club_slug": "nashediyon-ki-toli-nkt",
-  "updated_at": "2026-12-24T06:23:53.891886+00:00",
+  "updated_at": "2026-12-24T18:56:51.089971+00:00",
   "club": {
     "name": "Nashediyon Ki Toli - NKT",
     "members_count": 988,
-    "average_daily_rating": 810,
+    "average_daily_rating": 812,
     "created": 1761922937,
     "url": "https://api.chess.com/pub/club/nashediyon-ki-toli-nkt"
   },
   "latest_members": [
     {
-      "username": "consciously-dreamy",
-      "joined": 1798064118,
-      "url": "https://www.chess.com/member/consciously-dreamy",
-      "avatar": ""
+      "username": "srcgvgxsaf",
+      "joined": 1798158524,
+      "url": "https://www.chess.com/member/srcgvgxsaf",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/430293729.26531be5.200x200o.b2c66ccd78ad.jpg"
     },
     {
-      "username": "isaac6254b",
-      "joined": 1798055000,
-      "url": "https://www.chess.com/member/isaac6254b",
-      "avatar": ""
+      "username": "blue-spider-lilyx_x",
+      "joined": 1798145984,
+      "url": "https://www.chess.com/member/BLUE-spider-LILYx_x",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/567843496.b2364154.200x200o.e585516b4dac.jpg"
     },
     {
-      "username": "hackthing007",
-      "joined": 1798054919,
-      "url": "https://www.chess.com/member/hackthing007",
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/154140887.ca31ef77.200x200o.4440925a7523.png"
+      "username": "quireii",
+      "joined": 1798128650,
+      "url": "https://www.chess.com/member/QuireII",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/564050254.8ecf79f0.200x200o.13091c44fe62.jpg"
     }
   ],
   "next_team_match": {
