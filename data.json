@@ -1,37 +1,37 @@
 {
   "source": "Chess.com Published-Data API",
   "club_slug": "nashediyon-ki-toli-nkt",
-  "updated_at": "2026-12-25T06:27:08.174360+00:00",
+  "updated_at": "2026-12-25T18:50:49.022557+00:00",
   "club": {
     "name": "Nashediyon Ki Toli - NKT",
     "members_count": 984,
-    "average_daily_rating": 812,
+    "average_daily_rating": 811,
     "created": 1761922937,
     "url": "https://api.chess.com/pub/club/nashediyon-ki-toli-nkt"
   },
   "latest_members": [
     {
+      "username": "zoyi_01",
+      "joined": 1798248972,
+      "url": "https://www.chess.com/member/Zoyi_01",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/640328402.6da91063.200x200o.c7a9b88e74d9.jpg"
+    },
+    {
+      "username": "dreaming-obsidian",
+      "joined": 1798247321,
+      "url": "https://www.chess.com/member/Dreaming-Obsidian",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/640856392.be786274.200x200o.ced31b4a62f2.jpg"
+    },
+    {
       "username": "madliney",
       "joined": 1798168368,
       "url": "https://www.chess.com/member/MADliney",
       "avatar": "https://images.chesscomfiles.com/uploads/v1/user/644683980.3d7a284b.200x200o.8f9def44566a.jpg"
-    },
-    {
-      "username": "blue-spider-lilyx_x",
-      "joined": 1798145984,
-      "url": "https://www.chess.com/member/BLUE-spider-LILYx_x",
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/567843496.b2364154.200x200o.e585516b4dac.jpg"
-    },
-    {
-      "username": "quireii",
-      "joined": 1798128650,
-      "url": "https://www.chess.com/member/QuireII",
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/564050254.8ecf79f0.200x200o.13091c44fe62.jpg"
     }
   ],
   "next_team_match": {
-    "name": "NKT WINTER CASABLANCA ",
-    "start_time": 1798199100,
-    "url": "https://api.chess.com/pub/match/5015628"
+    "name": "NKT WINTER CASABLANCA MATCHUP",
+    "start_time": 1798286400,
+    "url": "https://api.chess.com/pub/match/5015622"
   }
 }
