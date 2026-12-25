@@ -1,20 +1,20 @@
 {
   "source": "Chess.com Published-Data API",
   "club_slug": "nashediyon-ki-toli-nkt",
-  "updated_at": "2026-12-24T18:56:51.089971+00:00",
+  "updated_at": "2026-12-25T06:27:08.174360+00:00",
   "club": {
     "name": "Nashediyon Ki Toli - NKT",
-    "members_count": 988,
+    "members_count": 984,
     "average_daily_rating": 812,
     "created": 1761922937,
     "url": "https://api.chess.com/pub/club/nashediyon-ki-toli-nkt"
   },
   "latest_members": [
     {
-      "username": "srcgvgxsaf",
-      "joined": 1798158524,
-      "url": "https://www.chess.com/member/srcgvgxsaf",
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/430293729.26531be5.200x200o.b2c66ccd78ad.jpg"
+      "username": "madliney",
+      "joined": 1798168368,
+      "url": "https://www.chess.com/member/MADliney",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/644683980.3d7a284b.200x200o.8f9def44566a.jpg"
     },
     {
       "username": "blue-spider-lilyx_x",
