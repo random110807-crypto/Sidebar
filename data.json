@@ -1,11 +1,11 @@
 {
   "source": "Chess.com Published-Data API",
   "club_slug": "nashediyon-ki-toli-nkt",
-  "updated_at": "2026-12-26T06:14:22.677855+00:00",
+  "updated_at": "2026-12-26T17:44:51.933438+00:00",
   "club": {
     "name": "Nashediyon Ki Toli - NKT",
-    "members_count": 984,
-    "average_daily_rating": 811,
+    "members_count": 982,
+    "average_daily_rating": 809,
     "created": 1761922937,
     "url": "https://api.chess.com/pub/club/nashediyon-ki-toli-nkt"
   },
@@ -20,7 +20,7 @@
       "username": "dreaming-obsidian",
       "joined": 1798247321,
       "url": "https://www.chess.com/member/Dreaming-Obsidian",
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/640856392.be786274.200x200o.ced31b4a62f2.jpg"
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/640856392.ea588eec.200x200o.1921138fa470.jpg"
     },
     {
       "username": "madliney",
@@ -30,8 +30,8 @@
     }
   ],
   "next_team_match": {
-    "name": "NKT WINTER CASABLANCA MATCHUP",
-    "start_time": 1798286400,
-    "url": "https://api.chess.com/pub/match/5015622"
+    "name": "1200-1400",
+    "start_time": 1798392600,
+    "url": "https://api.chess.com/pub/match/5017288"
   }
 }
