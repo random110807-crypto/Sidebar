@@ -1,7 +1,7 @@
 {
   "source": "Chess.com Published-Data API",
   "club_slug": "nashediyon-ki-toli-nkt",
-  "updated_at": "2026-12-26T17:44:51.933438+00:00",
+  "updated_at": "2026-12-27T06:00:02.423599+00:00",
   "club": {
     "name": "Nashediyon Ki Toli - NKT",
     "members_count": 982,
@@ -11,16 +11,16 @@
   },
   "latest_members": [
     {
+      "username": "johnnyleefowler20080812",
+      "joined": 1798373398,
+      "url": "https://www.chess.com/member/JohnnyLeeFowler20080812",
+      "avatar": ""
+    },
+    {
       "username": "zoyi_01",
       "joined": 1798248972,
       "url": "https://www.chess.com/member/Zoyi_01",
       "avatar": "https://images.chesscomfiles.com/uploads/v1/user/640328402.6da91063.200x200o.c7a9b88e74d9.jpg"
-    },
-    {
-      "username": "dreaming-obsidian",
-      "joined": 1798247321,
-      "url": "https://www.chess.com/member/Dreaming-Obsidian",
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/640856392.ea588eec.200x200o.1921138fa470.jpg"
     },
     {
       "username": "madliney",
