@@ -1,15 +1,21 @@
 {
   "source": "Chess.com Published-Data API",
   "club_slug": "nashediyon-ki-toli-nkt",
-  "updated_at": "2026-12-27T06:00:02.423599+00:00",
+  "updated_at": "2026-12-27T18:08:03.213026+00:00",
   "club": {
     "name": "Nashediyon Ki Toli - NKT",
-    "members_count": 982,
-    "average_daily_rating": 809,
+    "members_count": 981,
+    "average_daily_rating": 811,
     "created": 1761922937,
     "url": "https://api.chess.com/pub/club/nashediyon-ki-toli-nkt"
   },
   "latest_members": [
+    {
+      "username": "lucifer-shubham",
+      "joined": 1798421116,
+      "url": "https://www.chess.com/member/lucifer-shubham",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/631904336.1861e897.200x200o.481195bbcb3c.jpg"
+    },
     {
       "username": "johnnyleefowler20080812",
       "joined": 1798373398,
@@ -21,17 +27,11 @@
       "joined": 1798248972,
       "url": "https://www.chess.com/member/Zoyi_01",
       "avatar": "https://images.chesscomfiles.com/uploads/v1/user/640328402.6da91063.200x200o.c7a9b88e74d9.jpg"
-    },
-    {
-      "username": "madliney",
-      "joined": 1798168368,
-      "url": "https://www.chess.com/member/MADliney",
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/644683980.3d7a284b.200x200o.8f9def44566a.jpg"
     }
   ],
   "next_team_match": {
-    "name": "1200-1400",
-    "start_time": 1798392600,
-    "url": "https://api.chess.com/pub/match/5017288"
+    "name": "NKT WINTER CASABLANCA MATCHUPS 2",
+    "start_time": 1798482600,
+    "url": "https://api.chess.com/pub/match/5017294"
   }
 }
