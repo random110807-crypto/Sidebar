@@ -1,37 +1,37 @@
 {
   "source": "Chess.com Published-Data API",
   "club_slug": "nashediyon-ki-toli-nkt",
-  "updated_at": "2026-12-28T06:57:16.882783+00:00",
+  "updated_at": "2026-12-28T22:43:12.948409+00:00",
   "club": {
     "name": "Nashediyon Ki Toli - NKT",
-    "members_count": 981,
-    "average_daily_rating": 811,
+    "members_count": 982,
+    "average_daily_rating": 810,
     "created": 1761922937,
     "url": "https://api.chess.com/pub/club/nashediyon-ki-toli-nkt"
   },
   "latest_members": [
     {
-      "username": "evocativeoven6",
-      "joined": 1798421685,
-      "url": "https://www.chess.com/member/EvocativeOven6",
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/672016406.61833117.200x200o.66149c0de091.jpg"
+      "username": "xx_saffron_xx",
+      "joined": 1798493906,
+      "url": "https://www.chess.com/member/Xx_Saffron_xX",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/568883714.f05cc18c.200x200o.71af4f47b06b.jpg"
+    },
+    {
+      "username": "gecko_lozenge",
+      "joined": 1798478003,
+      "url": "https://www.chess.com/member/gecko_lozenge",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/594989382.1bdd7cd6.200x200o.93db26110a01.png"
     },
     {
       "username": "lucifer-shubham",
       "joined": 1798421116,
       "url": "https://www.chess.com/member/lucifer-shubham",
       "avatar": "https://images.chesscomfiles.com/uploads/v1/user/631904336.1861e897.200x200o.481195bbcb3c.jpg"
-    },
-    {
-      "username": "johnnyleefowler20080812",
-      "joined": 1798373398,
-      "url": "https://www.chess.com/member/JohnnyLeeFowler20080812",
-      "avatar": ""
     }
   ],
   "next_team_match": {
-    "name": "NKT WINTER CASABLANCA MATCHUPS 2",
-    "start_time": 1798482600,
-    "url": "https://api.chess.com/pub/match/5017294"
+    "name": "NKT WINTER CASABLANCA MATCHUPS 4",
+    "start_time": 1798569000,
+    "url": "https://api.chess.com/pub/match/5017324"
   }
 }
