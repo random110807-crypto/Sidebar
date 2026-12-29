@@ -1,10 +1,10 @@
 {
   "source": "Chess.com Published-Data API",
   "club_slug": "nashediyon-ki-toli-nkt",
-  "updated_at": "2026-12-29T07:24:30.669199+00:00",
+  "updated_at": "2026-12-29T20:09:59.227095+00:00",
   "club": {
     "name": "Nashediyon Ki Toli - NKT",
-    "members_count": 982,
+    "members_count": 981,
     "average_daily_rating": 810,
     "created": 1761922937,
     "url": "https://api.chess.com/pub/club/nashediyon-ki-toli-nkt"
@@ -30,8 +30,8 @@
     }
   ],
   "next_team_match": {
-    "name": "NKT WINTER CASABLANCA MATCHUPS 4",
-    "start_time": 1798569000,
-    "url": "https://api.chess.com/pub/match/5017324"
+    "name": "Chess University - Arabic vs Nashediyon Ki Toli - NKT",
+    "start_time": 1799602200,
+    "url": "https://api.chess.com/pub/match/5018426"
   }
 }
