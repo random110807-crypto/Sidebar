@@ -1,7 +1,7 @@
 {
   "source": "Chess.com Published-Data API",
   "club_slug": "nashediyon-ki-toli-nkt",
-  "updated_at": "2026-12-29T20:09:59.227095+00:00",
+  "updated_at": "2026-12-30T06:50:17.653681+00:00",
   "club": {
     "name": "Nashediyon Ki Toli - NKT",
     "members_count": 981,
@@ -10,6 +10,12 @@
     "url": "https://api.chess.com/pub/club/nashediyon-ki-toli-nkt"
   },
   "latest_members": [
+    {
+      "username": "misss_jasleen",
+      "joined": 1798641816,
+      "url": "https://www.chess.com/member/Misss_Jasleen",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/573844906.7b6ff64a.200x200o.428c2af57787.png"
+    },
     {
       "username": "xx_saffron_xx",
       "joined": 1798493906,
@@ -21,12 +27,6 @@
       "joined": 1798478003,
       "url": "https://www.chess.com/member/gecko_lozenge",
       "avatar": "https://images.chesscomfiles.com/uploads/v1/user/594989382.1bdd7cd6.200x200o.93db26110a01.png"
-    },
-    {
-      "username": "lucifer-shubham",
-      "joined": 1798421116,
-      "url": "https://www.chess.com/member/lucifer-shubham",
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/631904336.1861e897.200x200o.481195bbcb3c.jpg"
     }
   ],
   "next_team_match": {
