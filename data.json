@@ -1,32 +1,32 @@
 {
   "source": "Chess.com Published-Data API",
   "club_slug": "nashediyon-ki-toli-nkt",
-  "updated_at": "2026-12-30T06:50:17.653681+00:00",
+  "updated_at": "2026-12-30T23:24:00.864670+00:00",
   "club": {
     "name": "Nashediyon Ki Toli - NKT",
-    "members_count": 981,
+    "members_count": 986,
     "average_daily_rating": 810,
     "created": 1761922937,
     "url": "https://api.chess.com/pub/club/nashediyon-ki-toli-nkt"
   },
   "latest_members": [
     {
-      "username": "misss_jasleen",
-      "joined": 1798641816,
-      "url": "https://www.chess.com/member/Misss_Jasleen",
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/573844906.7b6ff64a.200x200o.428c2af57787.png"
+      "username": "notyourgoodboy",
+      "joined": 1798687409,
+      "url": "https://www.chess.com/member/NotYourGoodBoy",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/675739830.e1a86e78.200x200o.c581e54905e4.jpg"
     },
     {
-      "username": "xx_saffron_xx",
-      "joined": 1798493906,
-      "url": "https://www.chess.com/member/Xx_Saffron_xX",
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/568883714.f05cc18c.200x200o.71af4f47b06b.jpg"
+      "username": "deepakbissyan",
+      "joined": 1798672923,
+      "url": "https://www.chess.com/member/deepakbissyan",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/138515396.4e4d22b4.200x200o.3a2a1a77cc70.jpeg"
     },
     {
-      "username": "gecko_lozenge",
-      "joined": 1798478003,
-      "url": "https://www.chess.com/member/gecko_lozenge",
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/594989382.1bdd7cd6.200x200o.93db26110a01.png"
+      "username": "tskute",
+      "joined": 1798661556,
+      "url": "https://www.chess.com/member/Tskute",
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/477997198.9a870752.200x200o.39421773157e.png"
     }
   ],
   "next_team_match": {
