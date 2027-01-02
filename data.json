@@ -1,11 +1,11 @@
 {
   "source": "Chess.com Published-Data API",
   "club_slug": "nashediyon-ki-toli-nkt",
-  "updated_at": "2027-01-01T20:03:49.133965+00:00",
+  "updated_at": "2027-01-02T06:46:31.663106+00:00",
   "club": {
     "name": "Nashediyon Ki Toli - NKT",
-    "members_count": 986,
-    "average_daily_rating": 813,
+    "members_count": 987,
+    "average_daily_rating": 814,
     "created": 1761922937,
     "url": "https://api.chess.com/pub/club/nashediyon-ki-toli-nkt"
   },
